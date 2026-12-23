@@ -17,5 +17,5 @@
   "homepage": "https://aitools.cryptonisation.pro/mcp/",
   "bugs": { "url": "https://github.com/sashazyl-droid/cryptonisation-ai-tools-mcp/issues" },
   "license": "MIT",
-  "dependencies": { "@modelcontextprotocol/sdk": "1.32.2" }
+  "dependencies": { "@modelcontextprotocol/sdk": "1.32.3" }
 }
